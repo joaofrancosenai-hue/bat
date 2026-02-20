@@ -1,0 +1,10 @@
+CD nome da pasta - entrar na pasta 
+CLS Limpar terminal 
+DIR Ver todas as pastas
+MKDIR Criar pasta 
+CD .. Sair da pasta 
+MOVE - mover arquivo para um diretório
+COPY - copiar um arquivo para um diretório
+DEL - deletar arquivo
+TYPE CON > - criar arquivo (txt)
+COPY CON - editar um arquivo (txt)
